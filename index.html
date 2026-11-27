@@ -27,7 +27,16 @@
 
         <form action="" class="form" data-form novalidate>
           <div class="form__field">
-            <input type="text" name="first-name" placeholder="First Name" required aria-label="First Name" aria-invalid="false" />
+            <input
+              type="text"
+              name="first-name"
+              class="form__input"
+              placeholder="First Name"
+              required
+              aria-label="First Name"
+              aria-invalid="false"
+              aria-describedby="first-name-error"
+            />
 
             <svg width="24" height="24" xmlns="http://www.w3.org/2000/svg" class="form__error-icon">
               <g fill="none" fill-rule="evenodd">
@@ -37,11 +46,20 @@
               </g>
             </svg>
 
-            <p class="form__error_msg" data-error-msg></p>
+            <p id="first-name-error" class="form__error_msg" data-error-msg></p>
           </div>
 
           <div class="form__field">
-            <input type="text" name="last-name" placeholder="Last Name" required aria-label="Last Name" aria-invalid="false" />
+            <input
+              type="text"
+              name="last-name"
+              class="form__input"
+              placeholder="Last Name"
+              required
+              aria-label="Last Name"
+              aria-invalid="false"
+              aria-describedby="last-name-error"
+            />
 
             <svg width="24" height="24" xmlns="http://www.w3.org/2000/svg" class="form__error-icon">
               <g fill="none" fill-rule="evenodd">
@@ -51,11 +69,20 @@
               </g>
             </svg>
 
-            <p class="form__error_msg" data-error-msg></p>
+            <p id="last-name-error" class="form__error_msg" data-error-msg></p>
           </div>
 
           <div class="form__field">
-            <input type="email" name="email" placeholder="Email Address" required aria-label="Email Address" aria-invalid="false" />
+            <input
+              type="email"
+              name="email"
+              class="form__input"
+              placeholder="Email Address"
+              required
+              aria-label="Email Address"
+              aria-invalid="false"
+              aria-describedby="email-error"
+            />
 
             <svg width="24" height="24" xmlns="http://www.w3.org/2000/svg" class="form__error-icon">
               <g fill="none" fill-rule="evenodd">
@@ -65,11 +92,20 @@
               </g>
             </svg>
 
-            <p class="form__error_msg" data-error-msg></p>
+            <p id="email-error" class="form__error_msg" data-error-msg></p>
           </div>
 
           <div class="form__field">
-            <input type="password" name="password" placeholder="Password" required aria-label="Password" aria-invalid="false" />
+            <input
+              type="password"
+              name="password"
+              class="form__input"
+              placeholder="Password"
+              required
+              aria-label="Password"
+              aria-invalid="false"
+              aria-describedby="password-error"
+            />
 
             <svg width="24" height="24" xmlns="http://www.w3.org/2000/svg" class="form__error-icon">
               <g fill="none" fill-rule="evenodd">
@@ -79,10 +115,10 @@
               </g>
             </svg>
 
-            <p class="form__error_msg" data-error-msg></p>
+            <p id="password-error" class="form__error_msg" data-error-msg></p>
           </div>
 
-          <button type="submit" class="form__submit-btn" data-submit-btn aria-label="Claim your free trial">Claim your free trial</button>
+          <button type="submit" class="form__submit-btn" data-submit-btn>Claim your free trial</button>
 
           <p class="form__terms">By clicking the button you are agreeing to our <a href="#" class="form__terms-link">Terms and Services</a></p>
         </form>
