@@ -105,6 +105,11 @@ body {
   place-content: center;
 }
 
+:focus-visible {
+  outline: 2.5px solid var(--focus-color);
+  border-radius: 4px;
+}
+
 main {
   max-width: 37.5rem;
 
@@ -140,7 +145,7 @@ main {
 
 .form {
   --box-bg-color: white;
-  --_focus-color: var(--_purple-700);
+  --focus-color: var(--_purple-700); /* focus, caret */
 
   padding: clamp(var(--_space-5), 0.81rem + 1.878vw, var(--_space-10));
 
@@ -148,18 +153,27 @@ main {
   gap: var(--_space-4);
 }
 
-:focus-visible {
-  outline: 2.5px solid var(--_focus-color);
-  outline-offset: 2px;
-  border-radius: 4px;
-}
-
 .form__field {
   --_error-icon-width: 24px;
   --_error-icon-margin-inline: var(--_space-4);
+  --input-border-color: var(--_purple-350); /* input border */
 
   display: grid;
   grid-template-columns: 1fr auto;
+}
+.form__field--error {
+  --_error-color: var(--_red-400);
+  --input-border-color: var(--_error-color);
+  --focus-color: var(--_error-color);
+}
+.form__field--error .form__input {
+  border-width: 2px;
+}
+.form__field--error .form__input::placeholder {
+  color: var(--_error-color);
+}
+.form__field--error .form__error-icon {
+  display: block;
 }
 
 .form__input,
@@ -177,13 +191,10 @@ main {
 
   font-size: var(--_fs-sm);
 
-  border: 1px solid var(--_purple-350);
-  caret-color: var(--_focus-color);
+  border: 1px solid var(--input-border-color);
+  caret-color: var(--focus-color);
 
   grid-area: 1 / 1 / 2 / -1;
-}
-.form__input:where(:focus, :focus-visible) {
-  outline-offset: 0;
 }
 
 .form__error-icon {
@@ -195,8 +206,10 @@ main {
 }
 
 .form__error_msg {
+  padding-block: var(--_space-2);
+
+  font-size: var(--_fs-2xs);
   text-align: right;
-  font-size: var(--_fs-xs);
   color: var(--_red-400);
 
   grid-area: 2 / 1 / 3 / -1;

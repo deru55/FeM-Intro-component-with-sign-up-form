@@ -26,11 +26,12 @@
         <p class="signup__trial"><strong>Try it free 7 days</strong> then $20/mo. thereafter</p>
 
         <form action="" class="form" data-form novalidate>
-          <div class="form__field">
+          <div class="form__field" data-form-field>
             <input
               type="text"
               name="first-name"
               class="form__input"
+              data-form-input
               placeholder="First Name"
               required
               aria-label="First Name"
@@ -49,11 +50,12 @@
             <p id="first-name-error" class="form__error_msg" data-error-msg></p>
           </div>
 
-          <div class="form__field">
+          <div class="form__field" data-form-field>
             <input
               type="text"
               name="last-name"
               class="form__input"
+              data-form-input
               placeholder="Last Name"
               required
               aria-label="Last Name"
@@ -72,11 +74,12 @@
             <p id="last-name-error" class="form__error_msg" data-error-msg></p>
           </div>
 
-          <div class="form__field">
+          <div class="form__field" data-form-field>
             <input
               type="email"
               name="email"
               class="form__input"
+              data-form-input
               placeholder="Email Address"
               required
               aria-label="Email Address"
@@ -95,11 +98,12 @@
             <p id="email-error" class="form__error_msg" data-error-msg></p>
           </div>
 
-          <div class="form__field">
+          <div class="form__field" data-form-field>
             <input
               type="password"
               name="password"
               class="form__input"
+              data-form-input
               placeholder="Password"
               required
               aria-label="Password"
@@ -118,7 +122,7 @@
             <p id="password-error" class="form__error_msg" data-error-msg></p>
           </div>
 
-          <button type="submit" class="form__submit-btn" data-submit-btn>Claim your free trial</button>
+          <button type="submit" class="form__submit-btn">Claim your free trial</button>
 
           <p class="form__terms">By clicking the button you are agreeing to our <a href="#" class="form__terms-link">Terms and Services</a></p>
         </form>
